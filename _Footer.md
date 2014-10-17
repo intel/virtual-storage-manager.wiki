@@ -1,2 +1,1 @@
-Virtual Storage Manager
-Contact yaguang.wang for questions
+Virtual Storage Manager - Contact yaguang.wang for questions
