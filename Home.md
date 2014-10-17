@@ -2,7 +2,7 @@
 
 **Virtual Storage Manager (VSM) is a web-based management application for Ceph storage systems. VSM creates, manages, and monitors a Ceph cluster.**
 
-New to VSM
+[New to VSM](https://github.com/01org/virtual-storage-manager/wiki/New-to-VSM)
 
 Why Use VSM
 
