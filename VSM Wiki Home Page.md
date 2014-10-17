@@ -2,11 +2,7 @@
 
 [New to VSM](https://github.com/01org/virtual-storage-manager/wiki/New-to-VSM)
 
-Why Use VSM
-
 Getting started with VSM
-
-VSM Essentials
 
 Download VSM Releases 
 
