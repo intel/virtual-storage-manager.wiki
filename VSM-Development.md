@@ -7,7 +7,7 @@ Bugfix Patch Landing Checklist
 * A VSM JIRA ticket has been opened to track the issue
 * Test and commit your patch locally in your own environment
 * Your patch should follow these requirements for patch submission:
-** The Commit Comments are well formatted and useful
+    * The Commit Comments are well formatted and useful
 b.	Verify patch follows VSM Coding Guidelines (at least "git show | contrib/scripts/checkpatch.pl -" passes)
 c.	A regression test has been created that fails without the patch and passes with the patch
 d.	The patch has the appropriate signed off by line
