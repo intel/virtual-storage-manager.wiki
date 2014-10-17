@@ -4,9 +4,9 @@ Significant work has been put into testing VSM for functionality and stability, 
 The processes described below ensure that careful attention is paid prior to proposed changes being landed, whether the engineer works for Intel or some other contributing organization.
 
 Bugfix Patch Landing Checklist
-1. A VSM JIRA ticket has been opened to track the issue
-1. Test and commit your patch locally in your own environment
-1. Your patch should follow these requirements for patch submission:
+* A VSM JIRA ticket has been opened to track the issue
+* Test and commit your patch locally in your own environment
+* Your patch should follow these requirements for patch submission:
 a.	The Commit Comments are well formatted and useful
 b.	Verify patch follows VSM Coding Guidelines (at least "git show | contrib/scripts/checkpatch.pl -" passes)
 c.	A regression test has been created that fails without the patch and passes with the patch
