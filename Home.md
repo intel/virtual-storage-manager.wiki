@@ -1,3 +1,3 @@
-# VSM (Virtual Storage Manager) Wiki
+# Welcome to the VSM Wiki
 
 Test
