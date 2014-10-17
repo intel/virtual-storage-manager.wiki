@@ -4,7 +4,7 @@
 
 [Download VSM Releases](https://github.com/01org/virtual-storage-manager/wiki/Download-VSM-Releases)
 
-Roadmap
+[VSM Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
 
 VSM Development
 
