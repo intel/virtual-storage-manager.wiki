@@ -10,7 +10,6 @@ VSM Development
 
 VSM Documentation
 
-VSM Support
-VSM is community supported. Additionally, Intel community partners can provide VSM as part of a Ceph solution or appliance. Currently Fujitsu provides a supported Ceph product with VSM. 
+VSM Support 
 
 Community resources and Mail Lists 
