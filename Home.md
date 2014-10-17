@@ -10,6 +10,6 @@ VSM Development
 
 VSM Documentation
 
-VSM Support 
+[VSM Support](https://github.com/01org/virtual-storage-manager/wiki/VSM-Support)
 
 Community resources and Mail Lists 
