@@ -1,4 +1,4 @@
-VSM 1.0 – planned availability January 2015
+Summary for VSM 1.0 – planned availability January 2015
 * Create erasure coded pools
 * Create replicated pools using separate (heterogeneous) primary and replica storage groups
 * VSM will use ceph-deploy infrastructure
@@ -7,3 +7,5 @@ VSM 1.0 – planned availability January 2015
 * User quotas
 * Communications between the VSM operators’ browsers and the VSM web server are encrypted via self-signed SSL
 * Bug fixes
+
+For a historical look at VSM features as well as what's in 1.0 and our strategy, see the [VSM Roadmap Document](https://01.org/virtual-storage-manager/documentation/vsm-community-roadmap). 
