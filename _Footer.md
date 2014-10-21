@@ -1,1 +1,1 @@
-Virtual Storage Manager - Contact yaguang.wang for questions
+Virtual Storage Manager - Contact yaguang.wang@intel.com for questions
