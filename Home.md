@@ -2,7 +2,7 @@
 
 [Getting Started with VSM](https://github.com/01org/virtual-storage-manager/wiki/Getting-Started-with-VSM)
 
-[Download and Install VSM](https://github.com/01org/virtual-storage-manager/wiki/Download-VSM-Releases)
+[Download and Install VSM](https://github.com/01org/virtual-storage-manager/wiki/Download-and-Install-VSM)
 
 [VSM Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
 
