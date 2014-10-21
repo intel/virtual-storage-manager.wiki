@@ -1,2 +1,1 @@
-
-[Jira Bug and Feature Tracking}(https://01.org/jira/browse/VSM)
+[Jira Bug and Feature Tracking](https://01.org/jira/browse/VSM)
