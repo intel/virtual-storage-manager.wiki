@@ -8,8 +8,4 @@
 
 [VSM Development and How to Get Involved](https://github.com/01org/virtual-storage-manager/wiki/VSM-Development)
 
-VSM Documentation
-
-[VSM Support](https://github.com/01org/virtual-storage-manager/wiki/VSM-Support)
-
 Community resources and Mail Lists 
