@@ -6,7 +6,7 @@
 
 [VSM Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
 
-VSM Development
+VSM Development and How to Get Involved
 
 VSM Documentation
 
