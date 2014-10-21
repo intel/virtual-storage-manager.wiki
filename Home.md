@@ -8,4 +8,4 @@
 
 [VSM Development and How to Get Involved](https://github.com/01org/virtual-storage-manager/wiki/VSM-Development)
 
-Community resources and Mail Lists 
+Jira (bug tracker), Mail Lists, and Community Resources and 
