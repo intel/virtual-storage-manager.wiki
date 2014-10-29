@@ -4,8 +4,8 @@
 
 [Download and Install VSM](https://github.com/01org/virtual-storage-manager/wiki/Download-and-Install-VSM)
 
-[VSM Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
+[Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
 
-[VSM Development and How to Get Involved](https://github.com/01org/virtual-storage-manager/wiki/VSM-Development)
+[How to Get Involved](https://github.com/01org/virtual-storage-manager/wiki/VSM-Development)
 
 [Jira Issues and Feautes Tracking, Mail Lists, and Community Resources](https://github.com/01org/virtual-storage-manager/wiki/Community-Resources)
