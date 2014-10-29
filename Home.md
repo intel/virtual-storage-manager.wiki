@@ -7,5 +7,3 @@
 [Roadmap](https://github.com/01org/virtual-storage-manager/wiki/VSM-Roadmap)
 
 [How to Get Involved](https://github.com/01org/virtual-storage-manager/wiki/VSM-Development)
-
-[Jira Issues and Feautes Tracking, Mail Lists, and Community Resources](https://github.com/01org/virtual-storage-manager/wiki/Community-Resources)
