@@ -1,1 +1,0 @@
-On this page we have the information you need to download, install, and run VSM - including and release notes. 
